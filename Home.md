@@ -5,5 +5,6 @@ Welcome to the wiki, a collection of information about the following Autonomous 
 * Last group's wiki [[https://github.com/autonomous-racing-pg/ar-tu-do/wiki]]
 
 # TOC
-[[ Initial seminar ]] \\
+[[ Initial seminar ]]
+
 [[ Attic ]]
