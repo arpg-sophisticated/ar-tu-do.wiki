@@ -3,5 +3,5 @@
 Please Upload your slides and articles here.
 
 ## Kinematik und Dynamik des Fernlenkautos
-* [[Slides]](files/seminar/kinematik-slides.pdf)
+* [Slides](files/seminar/kinematik-slides.pdf)
 * Article
