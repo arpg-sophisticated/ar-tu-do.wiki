@@ -11,3 +11,6 @@ Please Upload your slides and articles here.
 
 ## Koordinatensysteme und Koordinatentransformationen
 * [Slides](files/seminar/koordinaten-slides.pdf)
+
+## CUDA Programmierung
+* [Slides](files/seminar/cuda.pdf)
