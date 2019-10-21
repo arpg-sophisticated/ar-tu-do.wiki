@@ -14,3 +14,8 @@ Please Upload your slides and articles here.
 
 ## CUDA Programmierung
 * [Slides](files/seminar/cuda.pdf)
+
+
+## Projektmanagement
+* [Slides](files/seminar/projektmanagement-slides.pdf)
+* [Article](files/seminar/projektmanagement.pdf)
