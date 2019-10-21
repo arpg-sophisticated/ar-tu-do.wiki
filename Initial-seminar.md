@@ -19,3 +19,7 @@ Please Upload your slides and articles here.
 ## Projektmanagement
 * [Slides](files/seminar/projektmanagement-slides.pdf)
 * [Article](files/seminar/projektmanagement.pdf)
+
+## ROS und Gazebo (1. Variante mit zwingenden Verbesserungspotential
+* [Slides] (files/seminar/ROS-Slides.pdf)
+* [Article] (files/seminar/ROS-Arbeit.pdf)
