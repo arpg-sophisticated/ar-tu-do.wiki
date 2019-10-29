@@ -6,5 +6,3 @@ Welcome to the wiki, a collection of information about the following Autonomous 
 
 # TOC
 [[ Initial seminar ]]
-
-[[ Attic ]]
