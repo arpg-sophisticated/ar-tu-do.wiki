@@ -15,8 +15,8 @@ Please Upload your slides and articles here.
 * [Article](files/seminar/koordinaten-arbeit.pdf)
 
 ## CUDA Programmierung
-* [Slides](files/seminar/cuda.pdf)
-
+* [Slides](files/seminar/cuda-slides.pdf)
+* [Article](files/seminar/cuda.pdf)
 
 ## Projektmanagement
 * [Slides](files/seminar/projektmanagement-slides.pdf)
