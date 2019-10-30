@@ -9,6 +9,7 @@
 # Install History 1.0:
 * Install Ubuntu
 * Download and install guest additions [[ https://download.virtualbox.org/virtualbox ]]
+* Follow [[https://blogs.oracle.com/scoter/oracle-vm-virtualbox-6-3d-acceleration-for-ubuntu-1804-guest]]
 * Reboot
 * `apt-get install ssh extremetuxracer` - installs ssh and tuxracer / glxgears for testing
 * `visudo` - change `%sudo	ALL=(ALL:ALL) ALL` to `%sudo	ALL=(ALL:ALL) NOPASSWD:ALL` to get sudo without password
