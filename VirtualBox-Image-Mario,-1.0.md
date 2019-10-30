@@ -11,3 +11,8 @@
 * Download and install guest additions [[ https://download.virtualbox.org/virtualbox ]]
 * Reboot
 * `apt-get install ssh extremetuxracer` - installs ssh and tuxracer / glxgears for testing
+* `visudo` - change `%sudo	ALL=(ALL:ALL) ALL` to `%sudo	ALL=(ALL:ALL) NOPASSWD:ALL` to get sudo without password
+* `ssh-keygen` - just press enter until finish to create ssh key
+* `mkdir ~/stuff && cp -a .ssh/id_rsa.pub .ssh/authorized_keys && chmod 644 .ssh/authorized_keys && cp -a .ssh/id_rsa ~/stuff/ssh-key-mario` - allow ssh access with key and copies it into the stuff directory
+* `apt-get update -y && apt-get upgrade -y && apt-get dist-upgrade -y && apt-get install vim git chromium-browser` - updates system and installs stuff
+* Install scripts are used from our dev environment (with little changes), you'll find them in the stuff directory
