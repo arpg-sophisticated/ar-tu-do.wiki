@@ -1,4 +1,7 @@
 # Usage
+
+** Important: Neither VirtualBox, nor VMWare can passthrough 3D acceleration on Intel HD, so these images are considered untested. **
+
 * Download image (password is only available for group members):
   * [[VirtualBox | https://uni.fundm.one/pg/mario.ova]]
   * [[VMWare | https://uni.fundm.one/pg/mario.7z]]
