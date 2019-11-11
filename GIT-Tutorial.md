@@ -369,8 +369,27 @@ Für alles andere sollten sich einzelne Personen jeweils einen eigenen Branch an
 Für alles weitere zieht ihr euch jetzt mal eine Kopie meines Trees:
 
     git clone git@github.com:arpg-sophisticated/workshop-marge.git
+    cd workshop-marge
 
-und erstellt euch mal einen eigenen Branch:
+und lasst euch die Liste anzeigen. Dann erstellt euch mal einen eigenen Branch:
+
+    git branch
+    git branch test-NAME-lalala
+    git branch
+
+Jetzt taucht der neue Branch in der Liste auf. Das '+' markiert den aktiven, das sollte im Moment noch master sein. Wechseln wir also mal dahin, ändern was, added, commiten pullen.
+
+    git checkout test-NAME-lalala
+    vim README.md
+    git add README.md
+    git commit -m "branchblabla"
+    git push
+
+Beim Push kommt ein Fehler, da der Branch noch nicht auf dem Server existiert, das machen wir einmalig mit
+
+    git push --set-upstream origin test-NAME-lalala
+
+**NOCHMAL: JEDER SOLLTE IN SEINEM EIGENEN BRANCH ARBEITEN**
 
 ### merge
 
