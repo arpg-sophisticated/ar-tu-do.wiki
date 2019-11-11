@@ -19,18 +19,20 @@ Der Schlüssel kann unter:
 
 hinterlegt werden.
 
-**WICHTIG: Der SSH Schlüssel besteht aus 2 Teilen, der Datei id_rsa (privat) und id_rsa.pub. Die erste Datei sollte gut gesichert werden (sowohl gegen Verlust, als auch gegen Diebstahl).
+**WICHTIG: Der SSH Schlüssel besteht aus 2 Teilen, der Datei id_rsa (privat) und id_rsa.pub. Die erste Datei sollte gut gesichert werden (sowohl gegen Verlust, als auch gegen Diebstahl).**
 
 ## SSH Schlüssel ins Hauptrepository
 
-Ich werde alle Schlüssel die ich dort finde beim Überarbeiten des OS auf dem Auto zum Login freischalten. Als kleine Übung, quasi zum warm machen, laden wir den mal ins Hauptrepo hoch. Ihr könnt natürlich auch mehrere Schlüssel dort ablegen (ich habe z.B. pro Gerät mit dem ich arbeite einen). Ich hinterlege aber nur auf Anfrage auf dem Auto, zeige euch aber sehr gerne wie das geht:
+Ich werde alle Schlüssel die ich dort finde beim Überarbeiten des OS auf dem Auto zum Login freischalten. Als kleine Übung, quasi zum warm machen, laden wir den mal ins Hauptrepo hoch. Ihr könnt natürlich auch mehrere Schlüssel dort ablegen (ich habe z.B. pro Gerät mit dem ich arbeite einen). 
+
+Ich hinterlege aber nur auf Anfrage auf dem Auto, zeige euch aber sehr gerne wie das geht:
 
 ### SSH Schlüssel auf Rechner hinterlegen:
 
 Auf dem Rechner, von dem aus zugegriffen werden soll, muss die Datei id_rsa in den Ordner ~/.ssh/, dabei muss sie eurem Benutzer gehören und nur für den auch lesbar sein:
 
-    chmod 600 .ssh
-    chmod 600 .ssh/id_rsa
+    chmod 600 ~/.ssh
+    chmod 600 ~/.ssh/id_rsa
 
 Auf dem Ziel-System muss im Verzeichnis des Users, mit ihr zugreifen wollt, der öffentliche Schlüssel in die Datei:
 
@@ -38,7 +40,7 @@ Auf dem Ziel-System muss im Verzeichnis des Users, mit ihr zugreifen wollt, der 
 
 Auch diese Datei sollte nur für den User beschreibar sein:
 
-    chmod 644 .ssh/authorized_keys
+    chmod 644 ~/.ssh/authorized_keys
 
 ## Repository anlegen
 
