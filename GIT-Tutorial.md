@@ -79,6 +79,12 @@ Dieser Befehl synchronisiert eure lokale Kopie mit der Serverversion. Hierbei ka
 
 Hiermit werden Änderungen bzw. Dateien oder Ordner für den nächsten Commit vorgemerkt. Als Parameter kann ein Verzeichnis oder einzelne Dateien angegeben werden. Verzeichnisse werden dann immer rekursiv auf Änderungen überprüft.
 
+Mit TAB kann man übrigens sehr komfortabel die Dateien finden, die für einen commit in Frage kommen. Ferner kann man sich mit dem Befehl
+
+    git status
+
+eine Liste der vorgemerkten und nicht aufgenommenen Änderungen relativ zum aktuellen Pfad zeigen lassen.
+
 ### commit
 
 Sofern ihr Änderungen mit add vorgemerkt habt, könnt ihr sie damit in eurer lokalen Kopie committen.
@@ -87,9 +93,11 @@ Sofern ihr Änderungen mit add vorgemerkt habt, könnt ihr sie damit in eurer lo
 
 Zeigt euch, sofern ihr etwas mit add vorgemerkt habt, eine entsprechende Liste an mit Änderungen die dabei sind, aber auch Dateien, die nicht im commit enthalten sind. Wichtig: Immer eine sinnvolle Message ganz oben hinterlegen (mehr dazu später).
 
+Im obigen Beispiel haben wir es uns einfach gemacht und direkt die Message mit dem Parameter '-m' mitgegeben. Sollte man nur machen, wenn man genau weiß, was man eigentich mit add in der Queue hat.
+
 ### push
 
-Damit übertragt ihr die Änderungen final auf den Server, oder genauer, die Remote Kopie eures Branches. Im obigen Beispiel machen wir das direkt mit dem Master. Das war dann auch das einzige mal, bei dem wir direkt auf Master pushen. 
+Damit übertragt ihr die Änderungen final auf den Server, oder genauer, die Remote Kopie eures Branches. Im obigen Beispiel machen wir das direkt mit dem Master. Das war dann auch das einzige mal, bei dem wir in unserem Hauptprojekt direkt auf Master pushen. 
 
 Das sind die ganz einfachen Basics. Wir spielen jetzt jeder ein wenig in einem eigenen Repo, wir wollen ja nichts kaputt machen.
 
@@ -98,6 +106,28 @@ Das sind die ganz einfachen Basics. Wir spielen jetzt jeder ein wenig in einem e
 Wir werden alle im Rahmen des Workshops ein eigenes kleines Respository anlegen, damit wir uns vorerst nicht in die Quere kommen:
 - In GitHub unsere Organisation auswählen und rechts oben 'NEW' auswählen
 - Als Namen wählen wir etwas in der Art workshop-NAME (für das Tutorial verwende ich 'marge'). Initialisiert es einfach mit einem README.
+
+## Lokal klonen
+
+Holen wir uns mal unser neues Repo:
+
+    git clone git@github.com:arpg-sophisticated/workshop-marge.git
+    cd workshop-marge
+
+Hier haben wir die README.md, ändern wir mal was in der Datei. Anschließend schauen wir uns mal den Status an:
+
+    git status
+
+    Auf Branch master
+    Ihr Branch ist auf demselben Stand wie 'origin/master'.
+    
+    Änderungen, die nicht zum Commit vorgemerkt sind:
+      (benutzen Sie "git add <Datei>...", um die Änderungen zum Commit vorzumerken)
+      (benutzen Sie "git checkout -- <Datei>...", um die Änderungen im Arbeitsverzeichnis zu verwerfen)
+    
+	    geändert:       README.md
+    
+    keine Änderungen zum Commit vorgemerkt (benutzen Sie "git add" und/oder "git commit -a")
 
 ## Abschluss
 
