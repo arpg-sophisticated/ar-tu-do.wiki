@@ -65,6 +65,34 @@ Auch diese Datei sollte nur für den User beschreibar sein:
 
     chmod 644 ~/.ssh/authorized_keys
 
+## Was ist hier passiert?
+
+### clone 
+
+Hiermit legt ihr eine lokale Kopie des Repositorys an. Wenn keine weitere Optionen mitgegeben werden, dann wird der Branch 'master' kopiert. Auf Branches gehen wir noch ein. 
+
+### pull
+
+Dieser Befehl synchronisiert eure lokale Kopie mit der Serverversion. Hierbei kann es zu Konflikten kommen auf die wir später noch eingehen.
+
+### add
+
+Hiermit werden Änderungen bzw. Dateien oder Ordner für den nächsten Commit vorgemerkt. Als Parameter kann ein Verzeichnis oder einzelne Dateien angegeben werden. Verzeichnisse werden dann immer rekursiv auf Änderungen überprüft.
+
+### commit
+
+Sofern ihr Änderungen mit add vorgemerkt habt, könnt ihr sie damit in eurer lokalen Kopie committen.
+
+    git commit
+
+Zeigt euch, sofern ihr etwas mit add vorgemerkt habt, eine entsprechende Liste an mit Änderungen die dabei sind, aber auch Dateien, die nicht im commit enthalten sind. Wichtig: Immer eine sinnvolle Message ganz oben hinterlegen (mehr dazu später).
+
+### push
+
+Damit übertragt ihr die Änderungen final auf den Server, oder genauer, die Remote Kopie eures Branches. Im obigen Beispiel machen wir das direkt mit dem Master. Das war dann auch das einzige mal, bei dem wir direkt auf Master pushen. 
+
+Das sind die ganz einfachen Basics. Wir spielen jetzt jeder ein wenig in einem eigenen Repo, wir wollen ja nichts kaputt machen.
+
 ## Repository anlegen
 
 Wir werden alle im Rahmen des Workshops ein eigenes kleines Respository anlegen, damit wir uns vorerst nicht in die Quere kommen:
