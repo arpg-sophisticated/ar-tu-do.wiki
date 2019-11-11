@@ -13,9 +13,9 @@ Ihr solltet ihn mit einem Kennwort sichern. Einfach den Anweisungen folgen. Ansc
     cat ~./ssh/id_rsa.pub
 
 Der Schlüssel kann unter:
-- Settings
-- SSH and PGP Keys
-- New SSH Key
+* Settings
+* SSH and PGP Keys
+* New SSH Key
 
 hinterlegt werden.
 
@@ -23,9 +23,32 @@ hinterlegt werden.
 
 ## SSH Schlüssel ins Hauptrepository
 
+**Ab hier gehe ich davon aus, dass ihr in ein geeignetes Spiel-Verzeichnis gewechselt seid.**
+
 Ich werde alle Schlüssel die ich dort finde beim Überarbeiten des OS auf dem Auto zum Login freischalten. Als kleine Übung, quasi zum warm machen, laden wir den mal ins Hauptrepo hoch. Ihr könnt natürlich auch mehrere Schlüssel dort ablegen (ich habe z.B. pro Gerät mit dem ich arbeite einen). 
 
-Ich hinterlege aber nur auf Anfrage auf dem Auto, zeige euch aber sehr gerne wie das geht:
+Zuerst holen wir das Hauptrepo:
+
+    git clone git@github.com:arpg-sophisticated/ar-tu-do.git
+
+Falls ihr es schon auf eurem Rechner habt, dann geht in das Verzeichnis und macht ein Update. Sollte man eigentlich immer als erstes machen, wenn man mit der Arbeit anfängt:
+
+    git pull
+
+Wir kopieren den Schlüssel in das Verzeichnis, dabei sollte NAME passend gewählt werden:
+
+    cd ar-tu-do/ssh
+    cp -a ~/.ssh/id_rsa.pub ./NAME.pub
+
+Bitte achtet darauf, dass die Datei die Endung '.pub' hat, sonst nimmt kein Skript die später nicht auf. Nun fügen es wir dem REPO hinzu, machen einen commit und pushen das auf den Server.
+
+    git add NAME.pub
+    git commit -m "SSH Schlüssel Workshop, also irgendwas sinnvolles"
+    git push
+
+Jetzt ist euer Schlüssel für mich im Repo bereitgestellt.
+
+Ich hinterlege aber nur auf Anfrage auf dem Auto (oder werde es automatisieren, daher die Bitte mit der Endung), zeige euch aber sehr gerne wie das geht:
 
 ### SSH Schlüssel auf Rechner hinterlegen:
 
@@ -51,6 +74,6 @@ Wir werden alle im Rahmen des Workshops ein eigenes kleines Respository anlegen,
 ## Abschluss
 
 **Bitte, nein, kein Bitte. Räumt eure Repos wieder weg:**
-- Repo auswählen
-- Settings
-- Ganz unten in der Danger Zone 'Delete Repository'
+* Repo auswählen
+* Settings
+* Ganz unten in der Danger Zone 'Delete Repository'
