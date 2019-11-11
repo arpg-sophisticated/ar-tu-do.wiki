@@ -212,7 +212,7 @@ Ignoriert es nur im aktuellen Ordner und
 
     echo "*.temp" >> .gitignore
 
-Alle Dateien mit der Endung '.temp'. Weitere Kombinationen sind denkbar, spiel einfach damit. Meine Struktur sieht gerade so aus, einfach mal adden und commiten.
+Alle Dateien mit der Endung '.temp'. Weitere Kombinationen sind denkbar, spiel einfach damit. Meine Struktur sieht gerade so aus:
 
     ./dir-c
     ./dir-c/dsgdsgf.tmp
@@ -229,6 +229,8 @@ Alle Dateien mit der Endung '.temp'. Weitere Kombinationen sind denkbar, spiel e
     ./dir-a/a1
     ./dir-a/a3
     ./dir-a/a2
+
+Einfach mal adden und commiten:
 
     git add .
     git commit -m "lalala"
