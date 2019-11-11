@@ -129,6 +129,19 @@ Hier haben wir die README.md, ändern wir mal was in der Datei. Anschließend sc
     
     keine Änderungen zum Commit vorgemerkt (benutzen Sie "git add" und/oder "git commit -a")
 
+Alles klar, also machen wir mal ein add der Datei
+    git add README.md
+    git status
+
+    Auf Branch master
+    Ihr Branch ist auf demselben Stand wie 'origin/master'.
+    
+    Zum Commit vorgemerkte Änderungen:
+      (benutzen Sie "git reset HEAD <Datei>..." zum Entfernen aus der Staging-Area)
+    
+    	geändert:       README.md
+
+
 ## Abschluss
 
 **Bitte, nein, kein Bitte. Räumt eure Repos wieder weg:**
