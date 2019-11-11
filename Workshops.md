@@ -1,4 +1,5 @@
 # Workshops
 
-[[ GIT Tutorial ]] \\
+[[ GIT Tutorial ]]
+
 [[ GIT Rules ]]
