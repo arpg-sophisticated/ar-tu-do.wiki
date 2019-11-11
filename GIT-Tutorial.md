@@ -389,16 +389,58 @@ Beim Push kommt ein Fehler, da der Branch noch nicht auf dem Server existiert, d
 
     git push --set-upstream origin test-NAME-lalala
 
+Danach können wir normal pushen. Man kann jetzt jederzeit zwischen den branches wechseln und sich einfach mal die geänderte Datei ansehen - die ist in jedem Branch anders.
+
+    git checkout master
+    cat README.md
+    git checkout test-NAME-lalala
+    cat README.md
+
 **NOCHMAL: JEDER SOLLTE IN SEINEM EIGENEN BRANCH ARBEITEN**
 
-### merge
+Jetzt sollte man natürlich nicht zu lange in seiner eigenen Welt arbeiten, sondern regelmäßig zwischen den Branches mergen.
+
+### merge branch nach master
+
+    git checkout master
+    git merge test-NAME-lalala
+
+Wenn es zu keinen Konflikten kommt, dann ist der Master nun identisch mit dem Branch. Also sofort:
+
+    git push
+
+**WICHTIG: Meistens möchte man nur Teile zusammenführen, daher kann man hinter den merge Befehl Pfade schreiben, dann bezieht sich das merge nur auf diese Pfade - ansonsten geht es rekursiv auf den aktuellen Pfad. Das sollte auch die Regel sein, da es bei parallelem Arbeiten sonst nur zu Konflikten kommt. (Die wir handhaben, wie ich das oben beschrieben habe, Stichwort Lernprozess.)**
+
+### merge master nach branch
+
+Will ich meine Kopie auf den Stand des Masters bringen, wechsel ich dahin und merge:
+
+    git checkout test-NAME-lalala
+    git merge origin/master
+    git push
+
+### nochmal branches
+
+Das ist absolut essentiell. Übt das. Wir sollten hier im Workshop jetzt mal eben alle zusammen Konflikte bauen und Teilmergen, damit das einigermaßen sitzt.
 
 ### help
 
 Man kann sich hiermit die jeweilige Hilfe ausgeben lassen.
-`git help` zeigt einem die möglichen operationen, mit `git help <OPERATION>` bekommt man dann mehr Details.
+`git help` zeigt einem die möglichen Operationen, mit `git help <OPERATION>` bekommt man dann mehr Details.
+
+### pull request
+
+Wir sollten 
 
 ## Abschluss
+
+**Absolut wichtig:**
+* Eigene branches
+* Immer zuerst pull, bevor man was macht
+* Zeitnah commiten und pushen
+* Konflikte besprechen
+* Merge in Master nur nach Pull-Request
+* Pushen nicht vergessen
 
 Wir können hier nicht alles in der Breit machen, das bräuchte einen ganzen Tag. Oben ist das wichtigste Handwerkszeug. Setzt euch einfach mal hin uns spielt in einem einfachen Repo damit. 
 
