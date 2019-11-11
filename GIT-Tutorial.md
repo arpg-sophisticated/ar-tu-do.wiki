@@ -7,6 +7,7 @@
 Lernt den Umgang mit
 * VIM
 * Bash Skripten
+* diff und patch solltet ihr euch ansehen
 
 Es lohnt sich. Wer mit vim nicht klarkommt, sollte statt dessen immer nano in diesem Tutorial nutzen.
 
@@ -268,13 +269,48 @@ Jetzt kann man das in dem Issue sehen. Bin ich mir sicher, dass ich damit das Is
     git commit -m "closed #1 noch was gemacht"
     git push
 
-
+Damit wird das issue direkt geschlossen. Das geht jetzt nur, weil wir im Master arbeiten. Ist man in einem branch, passiert das erst beim merge (kommt noch). Details findet man in den Links.
 
 ### log
 
+Mit `git log` kann ich mir immer die letzten commits anzeigen lassen (und die commit ID). Man kann auch Dateien oder Ordner angeben um die Informationen einzugrenzen.
+
 ### diff
 
-### tag
+Ohne weitere Parameter zeit einem `git diff` alle Abweichungen vom aktuellen Stand zum letzten Commit im Code an. Auch hier kann man es mit Datei- oder Ordnernamen eingrenzen. Es geht aber auch mehr: Mit git log kann man sich ja die letzten Commit-IDs holen, die kann man hier verwenden:
+
+    git diff <COMMITID>
+
+Zeigt mir alle Änderungen von dieser ID bis zum aktuellen Stand. Auch das kann man wieder um Datei- oder Ordnernamen ergänzen.
+
+    git diff 83b37ea04b9b0d758f41ef90fd6f636f0c38f5bb README.md
+
+Zeit alle Änderungen seit der angegebenen ID:
+
+    diff --git a/README.md b/README.md
+    index 8b847ae..8776693 100644
+    --- a/README.md
+    +++ b/README.md
+    @@ -1,2 +1,12 @@
+     # workshop-marge
+     workshop-margeaaaaaaaa
+    +aaaa
+    +
+    +
+    +aaa
+    +aaaa
+    +
+    +
+    +sssdsd
+    +
+    +aa
+
+### tags
+
+Links:
+* [[ https://git-scm.com/book/de/v1/Git-Grundlagen-Tags ]]
+
+Ein Tag ist im Prinzip ein commit mit Name. Sagen wir ich habe in meinem Projekt die Version 1.0 fertig und will sie auch so nennen:
 
 ### branch
 
@@ -285,6 +321,11 @@ Jetzt kann man das in dem Issue sehen. Bin ich mir sicher, dass ich damit das Is
 ### reset
 
 ### merge
+
+### help
+
+Man kann sich hiermit die jeweilige Hilfe ausgeben lassen.
+`git help` zeigt einem die möglichen operationen, mit `git help <OPERATION>` bekommt man dann mehr Details.
 
 ## Abschluss
 
