@@ -310,15 +310,67 @@ Zeit alle Änderungen seit der angegebenen ID:
 Links:
 * [[ https://git-scm.com/book/de/v1/Git-Grundlagen-Tags ]]
 
-Ein Tag ist im Prinzip ein commit mit Name. Sagen wir ich habe in meinem Projekt die Version 1.0 fertig und will sie auch so nennen:
+Ein Tag ist im Prinzip ein commit mit Name. Sagen wir ich habe in meinem Projekt die Version 1.0 fertig und will sie auch so nennen. Ich schaue mir erstmal meine aktuellen Tags an
 
-### branch
+    git tag
 
-### merge
+Hier herrscht gähnende Leere. Also ein neues rein:
+
+    git tag -a v1.0 -m "Kluge beschreibung"
+    git tag
+
+Jetzt kann ich meine Tag sehen. Laden wir es hoch.
+
+    git push origin v1.0
+
+Tags sollten wir sehr sparsam verwenden, zumal sie global über alle Branches angelegt werden. Sie stellen im Prinzip einen Commit mit Namen für das gesamte Repository dar.
 
 ### pull
 
+Ich erwähnte ja, das man zum einen eigentlich nicht direkt am Master arbeitet, zum anderen immer erst mal ein pull machen sollte, wenn man anfängt. Wer mit mehrere Leuten am selben Branch oder mit mehrere Maschinen arbeitet, dem kann es passieren, dass es beim pull zu Konflikten kommt. Hier mal am Beispiel pull. Hier hat ein Schelm etwas geändert und gepusht, während ich auch an der Datei gearbeitet habe:
+
+    git pull
+    ....
+    error: Ihre lokalen Änderungen in den folgenden Dateien würden durch den Merge
+    überschrieben werden:
+	    README.md
+    Bitte committen oder stashen Sie Ihre Änderungen, bevor Sie mergen.
+    Abbruch
+
+3 Möglichkeiten:
+- Arbeitet man mit branches, kann man es mit `git mergetool` mergen. Out of scope. Details hier: [[https://gist.github.com/karenyyng/f19ff75c60f18b4b8149]]
+- Stashen unserer Änderungen in einen neuen Branch. Auch jetzt out of Scope. Details: [[ https://git-scm.com/docs/git-stash ]]
+- Unsere lokalen Änderungen wegwerfen mit reset.
+
 ### reset
+
+Am Beispiel der README.md geht das mit einer Datei per checkout der HEAD Revision:
+
+    git checkout HEAD -- README.md
+    git pull
+
+Und schon haben wir wieder die Serverversion. Hierbei gehen natürlich alle lokalen Änderungen an unserer Datei verloren. Will man **ALLES** in der lokalen Kopie zurücksetzen, dann geht das mittels
+
+    git reset --hard
+    git pull
+
+Dann ist ALLES wieder auf dem Serverstand.
+
+#### Konflikte allgemein
+
+Durch gemeinsames Arbeiten können alle möglichen Konflikte auftreten und das können wir jetzt hier nicht behandeln. Ich schlage vor, dass ihr mich ein Problemen mit pull oder push einfach anhaut, wir lösen das gemeinsam und als kleinen Lerneffekt kann der Betroffene das ja hier dokumentieren.
+
+### branch
+
+Um sich möglichst wenig in die Quere zu kommen, sollten Branches erstellt werden. Das kann man zum Beispiel machen wenn man (oder mehrere) z.B. an einem bestimmten Feature arbeiten möchte - dann wäre das ein Branch der von einer Gruppe genutzt wird. 
+
+Für alles andere sollten sich einzelne Personen jeweils einen eigenen Branch anlegen. In dem kann jeder in Ruhe für sich arbeiten und sobald etwas fertig ist (Fehler weg, neues Feature, allgemeine Geilheit erlangt), wird es in den Master gepullt. Am Master selbst wie NIE NIE NIE direkt gearbeitet. Der Master stellt immer eine konsistente, im besten Falle komplett lauffähige Version der Software dar. (Das Auto wird i.d.R. immer den Master benutzen, bzw. man kann auch dort problemlos einen Branch laden und den testen, bevor wir den in den Master kippen.) 
+
+Für alles weitere zieht ihr euch jetzt mal eine Kopie meines Trees:
+
+    git clone git@github.com:arpg-sophisticated/workshop-marge.git
+
+und erstellt euch mal einen eigenen Branch:
 
 ### merge
 
