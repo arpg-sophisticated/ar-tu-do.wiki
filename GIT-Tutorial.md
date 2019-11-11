@@ -101,13 +101,15 @@ Damit übertragt ihr die Änderungen final auf den Server, oder genauer, die Rem
 
 Das sind die ganz einfachen Basics. Wir spielen jetzt jeder ein wenig in einem eigenen Repo, wir wollen ja nichts kaputt machen.
 
-## Repository anlegen
+## Zeit zum Spielen
+
+### Repository anlegen
 
 Wir werden alle im Rahmen des Workshops ein eigenes kleines Respository anlegen, damit wir uns vorerst nicht in die Quere kommen:
 - In GitHub unsere Organisation auswählen und rechts oben 'NEW' auswählen
 - Als Namen wählen wir etwas in der Art workshop-NAME (für das Tutorial verwende ich 'marge'). Initialisiert es einfach mit einem README.
 
-## Lokal klonen
+### Lokal klonen und einfaches adden
 
 Holen wir uns mal unser neues Repo:
 
@@ -140,6 +142,96 @@ Alles klar, also machen wir mal ein add der Datei
       (benutzen Sie "git reset HEAD <Datei>..." zum Entfernen aus der Staging-Area)
     
     	geändert:       README.md
+
+Wunderbar, hauen wir mal ein bisschen Zeug ins Verzeichnis:
+
+    mkdir dir-a dir-b dir-c
+    touch dir-a/a1 dir-a/a2 dir-b/b1 dir-b/b2 dir-b/b3
+
+Wir wollen alles in unser repo haben, also 
+
+    git add .
+
+Legen wir mal noch eine Datei dazu
+
+    touch dir-a/a3
+
+Mit `git status` können wir nun sehen was Sache ist:
+
+    Auf Branch master
+    Ihr Branch ist auf demselben Stand wie 'origin/master'.
+    
+    Zum Commit vorgemerkte Änderungen:
+      (benutzen Sie "git reset HEAD <Datei>..." zum Entfernen aus der Staging-Area)
+    
+    	geändert:       README.md
+    	neue Datei:     dir-a/a1
+    	neue Datei:     dir-a/a2
+    	neue Datei:     dir-b/b1
+    	neue Datei:     dir-b/b2
+    	neue Datei:     dir-b/b3
+    
+    Unversionierte Dateien:
+      (benutzen Sie "git add <Datei>...", um die Änderungen zum Commit vorzumerken)
+    
+    	dir-a/a3
+
+Was fällt auf: Obwohl wir ein `git add .` gemacht haben, ist das Verzeichnis dir-c nicht dabei. **Weil es leer ist**. Leere Verzeichnisse kommen ohne Tricks nicht in den commit. 
+
+### ignore
+
+Angenommen wir wollen diese letzte Datei nie commiten. Wir können natürlich immer aufpassen ;) Aber dann können wir auch kein add mehr rekursiv nutzen ... doof. Dafür gibts ignore Dateien. Legen wir mal eine an:
+
+    echo "a3" > dir-a/.gitignore
+    git add ./dir-a/.gitignore
+
+Im status wird uns diese Datei jetzt nicht mehr angezeigt. Sie wird fortan ignoriert. Man kann natürlich auch reguläre Ausdrücke nutzen um Dateien mit bestimmten Namen zu ignorieren:
+
+    touch dir-c/c1 dir-c/sgdsfg.tmp dir-c/dsgdsgf.tmp
+    echo "./*.tmp" > dir-c/.gitignore
+    git add dir-c/.gitignore
+
+Mann kann auch ganze Verzeichnisse ignorieren:
+
+    mkdir dir-d
+    touch dir-d/d1
+    echo "./dir-d" > .gitignore
+    git add .gitignore
+
+Ein paar Anmerkungen:
+* Die ignore-files sollten mit in den commit, wirken aber sobald sie existieren (also schon vor dem add)
+* Ich halte es so, dass ich immer Dateien mit einer eigenen ignore-Datei im jeweiligen Verzeichnis ausschließe, man kann natürlich auch ganze Pfade angeben, aber dann wird es mit der Zeit unübersichtlich. Die Angaben wirken rekursiv. Daher stehen immer die './' vor den Angaben. Das wird besonders mächtig, wenn man reguläre Ausdrücke benutzt:
+
+    echo "1.temp" >> .gitignore
+
+Sorgt dafür, dass Dateien (oder Ordner) mit dem Namen '1.temp' unter der Struktur, in der die ignore Datei liegt, niemals im Repo landen. 
+
+    echo "./1.temp" >> .gitignore
+
+Ignoriert es nur im aktuellen Ordner und 
+
+    echo "*.temp" >> .gitignore
+
+Alle Dateien mit der Endung '.temp'. Weitere Kombinationen sind denkbar, spiel einfach damit. Meine Struktur sieht gerade so aus, einfach mal adden und commiten.
+
+    ./dir-c
+    ./dir-c/dsgdsgf.tmp
+    ./dir-c/sgdsfg.tmp
+    ./dir-c/c1
+    ./README.md
+    ./dir-d
+    ./dir-d/d1
+    ./dir-b
+    ./dir-b/b3
+    ./dir-b/b1
+    ./dir-b/b2
+    ./dir-a
+    ./dir-a/a1
+    ./dir-a/a3
+    ./dir-a/a2
+
+    git add .
+    git commit -m "lalala"
 
 
 ## Abschluss
