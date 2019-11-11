@@ -2,6 +2,35 @@
 
 **Sorry. this is for internal usage and only available in german.**
 
+## SSH Key
+
+Weil einfacher. Generiert (falls ihr noch keinen habt) und hinterlegt einen SSH Schlüssel in GitHub:
+
+`ssh-keygen`
+
+Ihr solltet ihn mit einem Kennwort sichern. Einfach den Anweisungen folgen. Anschließend geht ihr in eure GitHub Settings und hinterlegt euren öffentlichen Schlüssel, wenn ihr Standardpfade ausgewählt habt, kommt ihr da so dran:
+
+`cat ~./ssh/id_rsa.pub`
+
+Der Schlüssel kann unter:
+- Settings
+- SSH and PGP Keys
+- New SSH' Key
+
+hinterlegt werden.
+
+**WICHTIG: Der SSH Schlüssel besteht aus 2 Teilen, der Datei id_rsa (privat) und id_rsa.pub. Die erste Datei sollte gut gesichert werden (sowohl gegen Verlust, als auch gegen Diebstahl).
+
+## SSH Schlüssel ins Hauptrepository
+
+Ich werde alle Schlüssel die ich dort finde beim Überarbeiten des OS auf dem Auto zum Login freischalten. Als kleine Übung, quasi zum warm machen, laden wir den mal ins Hauptrepo hoch. Ihr könnt natürlich auch mehrere Schlüssel dort ablegen (ich habe z.B. pro Gerät mit dem ich arbeite einen). Ich hinterlege aber nur auf Anfrage auf dem Auto, zeige euch aber sehr gerne wie das geht:
+
+### SSH Schlüssel hinterlegen:
+
+Auf dem Ziel-System muss im Verzeichnis des Users, mit ihr zugreifen wollt, der öffentliche Schlüssel in die Datei:
+
+`~/.ssh/authorized_keys`
+
 ## Repository anlegen
 
 Wir werden alle im Rahmen des Workshops ein eigenes kleines Respository anlegen, damit wir uns vorerst nicht in die Quere kommen:
