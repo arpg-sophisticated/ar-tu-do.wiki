@@ -389,7 +389,8 @@ Beim Push kommt ein Fehler, da der Branch noch nicht auf dem Server existiert, d
 
     git push --set-upstream origin test-NAME-lalala
 
-Danach können wir normal pushen. Man kann jetzt jederzeit zwischen den branches wechseln und sich einfach mal die geänderte Datei ansehen - die ist in jedem Branch anders.
+Danach können wir normal pushen. Sobald der Branch auf dem Server ist, kann man es auch auf GitHub betrachten. 
+ Man kann jetzt jederzeit zwischen den branches wechseln und sich einfach mal die geänderte Datei ansehen - die ist in jedem Branch anders. 
 
     git checkout master
     cat README.md
@@ -409,7 +410,9 @@ Wenn es zu keinen Konflikten kommt, dann ist der Master nun identisch mit dem Br
 
     git push
 
-**WICHTIG: Meistens möchte man nur Teile zusammenführen, daher kann man hinter den merge Befehl Pfade schreiben, dann bezieht sich das merge nur auf diese Pfade - ansonsten geht es rekursiv auf den aktuellen Pfad. Das sollte auch die Regel sein, da es bei parallelem Arbeiten sonst nur zu Konflikten kommt. (Die wir handhaben, wie ich das oben beschrieben habe, Stichwort Lernprozess.)**
+**WICHTIG: Meistens möchte man nur Teile zusammenführen, daher kann man hinter den merge Befehl Pfade schreiben, dann bezieht sich das merge nur auf diese Pfade - ansonsten geht es rekursiv auf den aktuellen Pfad. Das sollte auch die Regel sein, da es bei parallelem Arbeiten sonst nur zu Konflikten kommt. (Die wir handhaben, wie ich das oben beschrieben habe, Stichwort Lernprozess.) Grundsätzlich gilt: Ändert und commited in eurem Branch nur, was auch gebraucht wird und arbeitet kleinschrittig.**
+
+**NOCH WICHTIGER: Das hier ist nur exemplarisch, wir machen das nämlich über Pull Requests!**
 
 ### merge master nach branch
 
@@ -430,7 +433,9 @@ Man kann sich hiermit die jeweilige Hilfe ausgeben lassen.
 
 ### pull request
 
-Wir sollten 
+Hat man nun etwas fertig sollte es zeitnah in den Master. Dafür kann man dann in seinem Branch auf Github einen Pull-Request eröffnen. Hierbei kann es natürlich zu Konflikten kommen, die muss man dann über das Webinterface auflösen. Sind sie dann oder vorher schon Konfliktfrei, kann man den Merge direkt in Github machen.
+
+**Grundsätzlich gilt: Ändert und commited in eurem Branch nur, was auch gebraucht wird und arbeitet kleinschrittig. Keiner will einen Merge mit 433 Konflikten - da wirft man viel Arbeit weg oder macht sie sich beim mergen.**
 
 ## Abschluss
 
