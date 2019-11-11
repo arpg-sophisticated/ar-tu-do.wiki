@@ -10,4 +10,7 @@ Wir werden alle im Rahmen des Workshops ein eigenes kleines Respository anlegen,
 
 ## Abschluss
 
-**Bitte räumt eure Repos wieder weg!**
+**Bitte, nein, kein Bitte. Räumt eure Repos wieder weg:**
+- Repo auswählen
+- Settings
+- Ganz unten in der Danger Zone 'Delete Repository'
