@@ -2,6 +2,14 @@
 
 **Sorry. this is for internal usage and only available in german.**
 
+## Vorab
+
+Lernt den Umgang mit
+* VIM
+* Bash Skripten
+
+Es lohnt sich. Wer mit vim nicht klarkommt, sollte statt dessen immer nano in diesem Tutorial nutzen.
+
 ## SSH Key
 
 Weil einfacher. Generiert (falls ihr noch keinen habt) und hinterlegt einen SSH Schlüssel in GitHub:
@@ -230,13 +238,57 @@ Alle Dateien mit der Endung '.temp'. Weitere Kombinationen sind denkbar, spiel e
     ./dir-a/a3
     ./dir-a/a2
 
-Einfach mal adden und commiten:
+Einfach mal adden, commiten und auf den Server:
 
     git add .
     git commit -m "lalala"
+    git push
 
+### commit messages
+
+Da man pro Sommit nur eine Message scheibt, sollten die Commits möglichst klein gehalten werden. Ein commit ist immer genau für eine Sache da! Die Message sollte immer eine ganz kurze Beschreibung enthalten, **WAS** gemacht wurde (siehe History bei der alten PG). Änderungen im Code kann man sich mit git ansehen, braucht keiner hinterlegen. Zudem kann ein Issue adressiert werden.
+
+### linking issues (and pull requests)
+
+Wichtige Links:
+* [[ https://help.github.com/en/github/managing-your-work-on-github/closing-issues-using-keywords ]]
+* [[ https://help.github.com/en/github/writing-on-github/autolinked-references-and-urls ]]
+
+Was machen wir jetzt, wenn wir eine Issue abarbeiten wollen? Hierfür legen wir mal eine an (in eurem Repo, nicht wie ich depp im richtigen ;) - Name irgendwas mit Workshop - mein Issue bekommt die Nummer #5). Jetzt ändere ich was an einer Datei, will aber nur referenzieren - dann schreibe ich einfach #1 mit in die commit message rein:
+
+    vim README.md (und dann lalalalala)
+    git add README.md
+    git commit -m "#1 lalalala gemacht"
+    git push
+
+Jetzt kann man das in dem Issue sehen. Bin ich mir sicher, dass ich damit das Issue gelöst habe, kann ich auch das machen:
+
+    vim README.md (und dann nochmal irgendwas)
+    git add README.md
+    git commit -m "closed #1 noch was gemacht"
+    git push
+
+
+
+### log
+
+### diff
+
+### tag
+
+### branch
+
+### merge
+
+### pull
+
+### reset
+
+### merge
 
 ## Abschluss
+
+Wir können hier nicht alles in der Breit machen, das bräuchte einen ganzen Tag. Oben ist das wichtigste Handwerkszeug. Setzt euch einfach mal hin uns spielt in einem einfachen Repo damit. 
 
 **Bitte, nein, kein Bitte. Räumt eure Repos wieder weg:**
 * Repo auswählen
