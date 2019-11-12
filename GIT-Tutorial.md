@@ -451,7 +451,7 @@ Hat man nun etwas fertig sollte es zeitnah in den Master. Dafür kann man dann i
 
 **Absolut wichtig:**
 * Eigene branches
-* Immer zuerst pull, bevor man was macht
+* Immer zuerst pull und git merge origin/master in seinem branch, bevor man was macht
 * Zeitnah commiten und pushen
 * Konflikte besprechen
 * Merge in Master nur nach Pull-Request
