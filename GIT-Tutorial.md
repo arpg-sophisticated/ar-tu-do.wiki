@@ -36,13 +36,20 @@ hinterlegt werden.
 
 Ich werde alle Schlüssel die ich dort finde beim Überarbeiten des OS auf dem Auto zum Login freischalten. Als kleine Übung, quasi zum warm machen, laden wir den mal ins Hauptrepo hoch. Ihr könnt natürlich auch mehrere Schlüssel dort ablegen (ich habe z.B. pro Gerät mit dem ich arbeite einen). 
 
-Zuerst holen wir das Hauptrepo:
+Als erstes legt ihr euch über Github einen eigenen Branch mit eurem Namen an. Meiner heißt 'marcel-common'.
+
+Dann holen wir das Hauptrepo:
 
     git clone git@github.com:arpg-sophisticated/ar-tu-do.git
 
 Falls ihr es schon auf eurem Rechner habt, dann geht in das Verzeichnis und macht ein Update. Sollte man eigentlich immer als erstes machen, wenn man mit der Arbeit anfängt:
 
     git pull
+
+Jetzt holen wir den branch und wechseln in diesen, dabei bitte den Namen entsprechend ersetzen:
+
+    git fetch origin marcel-common
+    git checkout marcel-common
 
 Wir kopieren den Schlüssel in das Verzeichnis, dabei sollte NAME passend gewählt werden:
 
@@ -55,7 +62,10 @@ Bitte achtet darauf, dass die Datei die Endung '.pub' hat, sonst nimmt kein Skri
     git commit -m "SSH Schlüssel Workshop, also irgendwas sinnvolles"
     git push
 
-Jetzt ist euer Schlüssel für mich im Repo bereitgestellt.
+Jetzt ist euer Schlüssel für mich im Repo, aber in eurem Branch bereitgestellt. Damit das in den Master kommt, letzt ihr jetzt über Github einen Pull-Request an. Dazu wechselt ihr in Github auf euren Branch. Dann rechts daneben auf 'New pull request'. Dann müsst ihr als Base Repository unseres auswählen. Dann einen netten Kommentar rein und auf Create Pull Request. Sagt mir eben bescheid, ich übernehme das in den Master. Sobald ich das übernommen habe, könnt ihr dem Master ein Update verpassen:
+
+    git checkout master
+    git pull
 
 Ich hinterlege aber nur auf Anfrage auf dem Auto (oder werde es automatisieren, daher die Bitte mit der Endung), zeige euch aber sehr gerne wie das geht:
 
