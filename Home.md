@@ -3,7 +3,6 @@ Welcome to the wiki, a collection of information about the following Autonomous 
 # TOC
 * [[ Initial seminar ]]
 * [[ VMs and installation of ROS and Gazebo ]]
-* [[ GIT Rules ]]
 * [[ Workshops ]]
 
 # Links
