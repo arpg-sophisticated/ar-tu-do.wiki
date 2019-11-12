@@ -86,6 +86,8 @@ Auch diese Datei sollte nur für den User beschreibar sein:
 
 ## Was ist hier passiert?
 
+Den Teil mit den Branches machen wir später. Vorerst ist folgendes wichtig:
+
 ### clone 
 
 Hiermit legt ihr eine lokale Kopie des Repositorys an. Wenn keine weitere Optionen mitgegeben werden, dann wird der Branch 'master' kopiert. Auf Branches gehen wir noch ein. 
