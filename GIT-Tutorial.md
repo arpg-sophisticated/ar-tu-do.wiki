@@ -378,6 +378,9 @@ Durch gemeinsames Arbeiten können alle möglichen Konflikte auftreten und das k
 
 ### checkout
 
+Links:
+* [[https://opensource.com/life/16/7/how-restore-older-file-versions-git]] 
+
 Damit kann man, neben branches, auch ältere Versionen einer Datei holen:
 
     git checkout HEAD filename
