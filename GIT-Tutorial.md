@@ -2,6 +2,10 @@
 
 **Sorry. this is for internal usage and only available in german.**
 
+## Definition Revision
+
+Stellt immer den Stand zu einem bestimmten Commit dar. Commits sind global über alle Branches, auch wenn sie nicht jeden Branch betreffen. **HEAD** ist immer die aktuellste Version.
+
 ## Vorab
 
 Lernt den Umgang mit
@@ -374,7 +378,11 @@ Durch gemeinsames Arbeiten können alle möglichen Konflikte auftreten und das k
 
 ### checkout
 
-Damit kann man, neben branches, auch ältere Versionen einer Datei holen.
+Damit kann man, neben branches, auch ältere Versionen einer Datei holen:
+
+    git checkout HEAD filename
+
+Holt die aktuellste Version von filename. Statt HEAD kann man natürlich auch eine bestimmte commit ID einsetzen (siehe log).
 
 ### branch
 
