@@ -7,6 +7,3 @@ Welcome to the wiki, a collection of information about the following Autonomous 
 # Links
 * Last group's project [[https://github.com/autonomous-racing-pg/ar-tu-do]]
 * Last group's wiki [[https://github.com/autonomous-racing-pg/ar-tu-do/wiki]]
-
-# Infos über das Auto
-* LIDAR Hokuyo UST-10LX
