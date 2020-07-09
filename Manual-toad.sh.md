@@ -10,7 +10,7 @@ to get some help about the usage.
 
 ## Prequisites
 
-For sure, you need a properly configured system with Ubuntu 16.04 or 18.04 running. Also you need 3D support enabled.
+For sure, you need a properly configured system with 18.04 running. Also you need 3D support enabled. For more detailled installation instructions, please refer to [[https://github.com/arpg-sophisticated/ar-tu-do/wiki/Installation|installation procedure]]
 
 **Important: To run the simulation via ssh on the remote system's X session, you'll need gdm3 and a gnome session running (and therefore a, no, ONE gdm-x-session process running), so that the system can guess the DISPLAY to use correctly. Sorry folks, Ubunutu/Wayland/??? massacre.**
 
