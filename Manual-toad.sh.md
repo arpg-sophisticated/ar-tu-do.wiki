@@ -1,6 +1,6 @@
 # About toad.sh
 
-This CLI tool contains the most important commands for userfull tasks. It must be called from inside its directory due relative paths.
+This CLI tool contains the most important commands for userfull tasks. It must be called from inside the ros_ws directory.
 
 To use it, copy toad.example to toad.settings and configure that file as needed. Then run
 
