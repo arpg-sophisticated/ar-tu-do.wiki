@@ -1,8 +1,10 @@
 Welcome to the wiki, a collection of information about the following Autonomous Racing project (TU Dortmund).
 
-# TOC
-* [[ Initial seminar ]]
-* [[ Workshops ]]
+In general we provide additional information
+
+# Usefull articles
+* [[ Manual toad.sh ]]
+* [[ Installation ]]
 * [[ Backup ]]
 
 # Links
