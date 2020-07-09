@@ -26,7 +26,7 @@ Depending on your system, date and the attitudes of the ubuntupeople and fanboys
 
 will crash, or just load sometimes or starts never, a.s.o. If you experience problems with gazebo, DOWNGRADE to the above mentioned version by putting
 
-http://packages.ros.org/ros/ubuntu bionic/main amd64 Packages
+'''http://packages.ros.org/ros/ubuntu bionic/main amd64 Packages'''
 
 into your sources.list and do a manual downgrade with aptitude for example.
 
