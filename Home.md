@@ -5,6 +5,9 @@ In general we provide additional information
 # Usefull articles
 * [[ Manual toad.sh ]]
 * [[ Installation ]]
+* [[ Telemetry data ]]
+* [[ Report creation ]]
+* [[ Video capture ]]
 * [[ Backup ]]
 
 # Links
