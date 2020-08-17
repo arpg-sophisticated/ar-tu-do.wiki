@@ -6,6 +6,7 @@ In general we provide additional information about several components that are n
 * [[ Manual toad.sh ]]
 * [[ Installation ]]
 * [[ Telemetry data ]]
+* [[ Connect Power and LIPO protection ]]
 * [[ Report creation ]]
 * [[ Video capture ]]
 * [[ Backup ]]
@@ -15,4 +16,4 @@ In general we provide additional information about several components that are n
 * Previous group's wiki [[https://github.com/autonomous-racing-pg/ar-tu-do/wiki]]
 * Previous group's final report: [[https://eldorado.tu-dortmund.de/handle/2003/21342]] 
 
-The final report is not online, yet. If you're interested search for 'PG 620' from time to time or contact the previous group directly.
+The final report of the last and our group is not online, yet. If you're interested search for 'PG 620' oder 'PG629' from time to time or contact the previous group or us directly.
