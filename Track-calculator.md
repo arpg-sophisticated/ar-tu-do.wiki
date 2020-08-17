@@ -6,6 +6,6 @@ You can set some basic values:
 - Different dimensions of the track
 - Scale as pixels per meter
 
-<img src="images/track-gen.png" alt="Racing with a wallfollowing algorithm" width="850"/>
+<img src="images/track-gen.png" alt="Racing with a wallfollowing algorithm" width="1000"/>
 
 In the end you'll get an idea of the speed for the given dimensions.
