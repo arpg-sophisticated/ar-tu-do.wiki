@@ -7,6 +7,7 @@ In general we provide additional information about several components that are n
 * [[ Installation ]]
 * [[ General usage ]]
 * [[ Telemetry data ]]
+* [[ About USB and serial devices ]]
 * [[ Connect Power and LIPO protection ]]
 * [[ Report creation ]]
 * [[ Video capture ]]
