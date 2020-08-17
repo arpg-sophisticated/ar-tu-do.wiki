@@ -12,6 +12,7 @@ In general we provide additional information about several components that are n
 * [[ Backup ]]
 
 # Links
+* Doxygen auto-generated documentation [[https://arpg-sophisticated.github.io/]]
 * Previous group's project [[https://github.com/autonomous-racing-pg/ar-tu-do]]
 * Previous group's wiki [[https://github.com/autonomous-racing-pg/ar-tu-do/wiki]]
 * Previous group's final report: [[https://eldorado.tu-dortmund.de/handle/2003/21342]] 
