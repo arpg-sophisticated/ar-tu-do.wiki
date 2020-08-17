@@ -10,6 +10,7 @@ In general we provide additional information about several components that are n
 * [[ Obstacles ]]
 * [[ RQT Settings of algorithms and parameter optimization]]
 * [[ Q-Learning ]]
+* [[ Available Tracks ]]
 * [[ Telemetry data ]]
 * [[ HUD in RViz ]]
 * [[ Track calculator ]]
