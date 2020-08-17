@@ -5,7 +5,7 @@ In not disabled, several telemtry data is collected while driving for two purpos
 - Saving as CSV and DAT file in the ```data/telemtry``` directory of project root
 
 
-This is done by the log_stats node. An offset is used filter out extreme values when the race is started in autonomous driving mode (currently first 100 values - this can be changed in the log_stats.h file). The only really measured values are current speed, allowed speed by algorithm and steering angle. The others are derived from the speed values.
+This is done by the ```log_stats node```. An offset is used filter out extreme values when the race is started in autonomous driving mode (currently first 100 values - this can be changed in the log_stats.h file). The only really measured values are current speed, allowed speed by algorithm and steering angle. The others are derived from the speed values.
 
 If the log_stats node is killed, it will be restarted automatically and creating a new dataset. We observed, that outside the simulation the node didn't receive any speed information anymore if the node is restarted, but we can't reproduce that problem and so cannot fix it atm.
 
