@@ -5,6 +5,7 @@ In general we provide additional information about several components that are n
 # Usefull articles
 * [[ Manual toad.sh ]]
 * [[ Installation ]]
+* [[ General usage ]]
 * [[ Telemetry data ]]
 * [[ Connect Power and LIPO protection ]]
 * [[ Report creation ]]
@@ -12,6 +13,9 @@ In general we provide additional information about several components that are n
 * [[ Backup ]]
 
 # Links
+* Website of F1/Tenth competition [[http://f1tenth.org/]]
+* Website of Group at LS12 at TU Dortmund [[https://ls12-www.cs.tu-dortmund.de/daes.1.html]]
+* Project presentation video [[https://www.youtube.com/watch?v=_UbwHDZvD58]]
 * Doxygen auto-generated documentation [[https://arpg-sophisticated.github.io/]]
 * Previous group's project [[https://github.com/autonomous-racing-pg/ar-tu-do]]
 * Previous group's wiki [[https://github.com/autonomous-racing-pg/ar-tu-do/wiki]]
