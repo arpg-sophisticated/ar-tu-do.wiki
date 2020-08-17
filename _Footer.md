@@ -1,0 +1,1 @@
+<img src="images/banner.png" alt="Racing with a wallfollowing algorithm" width="1000"/>
