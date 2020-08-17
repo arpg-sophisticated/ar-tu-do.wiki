@@ -145,10 +145,14 @@ Will copy all videos from car to current system.
 
 This is for creating several reports based on telemetry data. Please ensure proper configuration in toad.settings.
 
-### toad.sh telemetry list
+```toad.sh telemetry list```
 
 List available datasets for reports to include in configuration.
 
-### toad.sh telemetry report
+```toad.sh telemetry report```
 
 Create tex/pdf report with plots from collected telemetry data.
+
+```toad.sh telemetry move```
+
+Will copy all telemetry data from car to current system.
