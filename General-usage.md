@@ -18,7 +18,7 @@ To configure options at runtime, just run
 
 ```source ./devel/setup.bash && rosrun rqt_reconfigure rqt_reconfigure``` 
 
-inside ```ros_ws``.
+inside ```ros_ws```.
 
 # Racing
 
