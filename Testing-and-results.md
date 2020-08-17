@@ -149,7 +149,20 @@ Simulation output of WF5:
 [INFO] [1594276576.179836, 191.472000]: Lap 10 (forward): 0:18.99, average: 0:19.00
 ```
 
-When testing on the track, we observed that the car doesn't drive as fast as the telemetry states. We discovered that the factor for calculating the correct speed was 20, but should be 48 (Both values are on the website of the manufacturer, just have a look at [[ Speed in Gazebo an reality ]] if you're interested).
+When testing on the track, we observed that the car doesn't drive as fast as the telemetry states. We discovered that the factor for calculating the correct speed was 20, but should be 48 (Both values are on the website of the manufacturer, just have a look at [[ Speed in Gazebo an reality ]] if you're interested). After fixing this and some other minor issues, we got the following results:
 
+Only current speed:
 <img src="images/real-wf2-wf5-results1.png" width="1000"/>
+
+Current speed and maximum speed calculated by algorithms:
 <img src="images/real-wf2-wf5-results2.png" width="1000"/>
+
+Results:
+- WF2 has top speed of 3.15 m/s and average of 2.70 m/s
+- WF5 has top speed of 6.20 m/s and average of 3.60 m/s
+- The plan of the track shows, that the theoretical maximum is 7.00 m/s - therefore 6.20 m/s is near to the limit
+- The speed on WF5 is very close to the maximum allowed by the algotithm (and seems to be more realistic)
+
+The tests were done without obstacles as WF2 will fail. We tested WF5 with obstacles only up to 4.25 m/s by security reasons (we don't want to crash the car ... it's scary how fast this is, when you stand next to it).
+
+Mission accomplished :)
