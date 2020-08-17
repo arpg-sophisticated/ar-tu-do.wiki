@@ -55,134 +55,91 @@ This will reset the working dir to the current state of the configured branch an
 Arguments:
 * ```cron``` - this removes the confirmation (usefull for cron)
 
-```toad.sh system run [nogui,fast,drive,manual,customtrack]``` [trackname]
+```toad.sh system run [nogui,fast,drive,manual,customtrack,videohd,record]``` [trackname]
 
 This will run the gazebo simuation on the track which is specified in toad.settings.
 
 Arguments:
-* nogui - this disables the local gazebo client (more stable and performant on our systems)
-* fast - enforce fast mode
-* drive - enforce autonomous driving
-* manual - enforce manual driving
-* customtrack - start simulation with custom track as configured in toad.settings, you may add a trackname as 4th parameter to override track in settings
+* ```nogui``` - this disables the local gazebo client (more stable and performant on our systems)
+* ```fast``` - enforce fast mode
+* ```drive``` - enforce autonomous driving
+* ```manual``` - enforce manual driving
+* ```customtrack``` - start simulation with custom track as configured in toad.settings, you may add a trackname as 4th parameter to override track in settings
+* ```record``` - record video
+* ```videohd``` - enable 720p mode for cameras
 
 ## toad.sh car
 
 Commands to use on the car. Branch is configured in BRANCHCAR.
 
-### toad.sh car sshkeys [cron]
+```toad.sh car sshkeys [cron]```
 
 This updates the local and current user's authorized_keys file with the keys located in the ssh directory of the repository from the configured branch. Please don' use this on your own machine, because all group member will gain access to your system and your own authorized_keys file is lost. You have been warned.
 
 Arguments:
-* cron - this removes the confirmation (usefull for cron)
+* ```cron``` - this removes the confirmation (usefull for cron)
 
-### toad.sh car rebuild [cron]
+```toad.sh car rebuild [cron]```
 
 This removes the build directory and rebuild the whole project from the configured build branch. 
 
 Arguments:
-* cron - this removes the confirmation (usefull for cron)
+* ```cron``` - this removes the confirmation (usefull for cron)
 
-### toad.sh car resetbuild [cron]
+```toad.sh car resetbuild [cron]```
 
 This will reset the working dir to the current state of the configured branch and proceed like rebuild explained before. This reset will lead to a loss of all unpushed changes. You habe been warned.
 
 Arguments:
-* cron - this removes the confirmation (usefull for cron)
+* ```cron``` - this removes the confirmation (usefull for cron)
 
-### toad.sh car run [drive,manual]
+```toad.sh car run [drive,manual,record,videohd]```
 
 This will run all the software on the car.
 
 Arguments:
-* drive - enforce autonomous driving
-* manual -  enforce manual driving
+* ```drive``` - enforce autonomous driving
+* ```manual``` -  enforce manual driving
+* ```record``` - record video
+* ```videohd``` - enable 720p mode for cameras
 
-### toad.sh car remote [drive,manual]
+```toad.sh car remote [drive,manual,record,videohd]```
 
 This will run all the software on the car, but without rviz.
 
 Arguments:
-* drive - enforce autonomous driving
-* manual -  enforce manual driving
+* ```drive``` - enforce autonomous driving
+* ```manual``` -  enforce manual driving
+* ```record``` - record video
+* ```videohd``` - enable 720p mode for cameras
 
-### toad.sh car record
-
-Records rosbag on car to folder rosbags, arguments are mandatory. This command should be run parallel to the run command.
-
-Arguments:
-* camera - to record rosbag from camera
-
-### toad.sh car control
+```toad.sh car control```
 
 This will run rviz software on your machine connecting to the car.
-
-## toad.sh init
-
-**WARNING:** This stuff is hardly untested and may damage your system. Please report results and problems or supply patches to marcel.ebbrecht@googlemail.com.
-
-This could be used to initialize the whole system. Please checkout the repo before. This should only be used on Ubuntu 16.04 or 18.04. It is unusable on the car.
-
-### toad.sh init env
-
-This will initialize the environment based on the current working directory.
-
-### toad.sh init system [force]
-
-This will install everything you need on system side. Please ensure, that you're allowed to sudo.
-
-Arguments:
-* force - this will ommit the check of the correct system and force installation
-
-### toad.sh init ros [force]
-
-This will install all needed stuff regarding the software, like:
-* Libraries
-* Subprojects
-* ROS
-
-Please ensure, that you're allowed to sudo.
-
-Arguments:
-* force - this will ommit the check of the correct system and force installation in Ubuntu 18.04 mode
-
-### toad.sh init ide
-
-This will install IDEs and provide informations how to get the plugins for ROS
-* Visual Studio Code
-* Netbeans
-
-### toad.sh init camstream
-
-This will install all packages required for camera streaming server and client.
-
-## toad.sh slack
-
-This is for sending messages to slack channels configured in settings.
-
-### toad.sh slack status
-
-Sends a preconfigured status message (look at the code).
-
-### toad.sh slack custom 'MESSAGE'
-
-Sends a custom message given in parantheses.
-
-Arguments:
-* MESSAGE - the message to send. Must be a string in parantheses.
 
 ## toad.sh video
 
 This is for converting videos recorded by ros and rviz.
 
-### toad.sh video list
+```toad.sh video list```
 
 This lists all video files available for conversion.
 
-### toad.sh video convert DATASET
+```toad.sh video cam DATASET```
 
-Converts videos from given DATASET.
+Converts camera videos from given DATASET.
+
+```toad.sh video rviz DATASET```
+
+Converts rviz videos from given DATASET.
+
+```toad.sh video stitch DATASET```
+
+Stitches rviz and camera videos from given DATASET.
+
+```toad.sh video move```
+
+Will copy all videos from car to current system.
 
 ## toad.sh telemetry
 
