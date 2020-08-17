@@ -6,7 +6,7 @@ In general we provide additional information about several components that are n
 * [[ Manual toad.sh ]]
 * [[ Installation ]]
 * [[ General usage ]]
-* [[ Current results ]]
+* [[ Testing and current results ]]
 * [[ Obstacles ]]
 * [[ Telemetry data ]]
 * [[ HUD in RViz ]]
