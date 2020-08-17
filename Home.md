@@ -6,7 +6,7 @@ In general we provide additional information about several components that are n
 * [[ Manual toad.sh ]]
 * [[ Installation ]]
 * [[ General usage ]]
-* [[ Telemetry data ]]
+* [[ Telemetry data and HUD ]]
 * [[ Track calculator ]]
 * [[ About USB and serial devices ]]
 * [[ Connect Power and LIPO protection ]]
