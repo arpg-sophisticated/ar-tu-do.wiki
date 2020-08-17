@@ -1,4 +1,4 @@
-<img src="doc/banner.png" alt="Racing with a wallfollowing algorithm" width="1000"/>
+<img src="images/banner.png" alt="Racing with a wallfollowing algorithm" width="1000"/>
 
 Welcome to the wiki, a collection of information about the following Autonomous Racing project (TU Dortmund).
 
