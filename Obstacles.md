@@ -1,0 +1,3 @@
+It was on goal of the project to implement obstacle detection and avoidance. The good news: The car is able to drive around them as it detects them as part of the track if they stand by the side and drives through the bigger gap. The avoidance of mid-standing obstacles should also work (unless they're exactly(!) in the middle) but we wasn't able to test that in depth because our testsite only allowed a very narrow track (1.2m width).
+
+FIXME PETE
