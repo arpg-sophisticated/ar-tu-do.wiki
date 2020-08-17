@@ -8,7 +8,7 @@ In general we provide additional information about several components that are n
 * [[ General usage ]]
 * [[ Testing and results ]]
 * [[ Obstacles ]]
-* [[ RQT Settings of Wallfollowing 5 ]]
+* [[ RQT Settings of Wallfollowing 5 and parameter optimization]]
 * [[ Telemetry data ]]
 * [[ HUD in RViz ]]
 * [[ Track calculator ]]
