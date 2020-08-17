@@ -34,28 +34,28 @@ into your sources.list and do a manual downgrade with aptitude for example.
 
 Commands to use on a normal computer or on the build server. Branch is configured in BRANCHBUILD.
 
-### toad.sh system sshkeys [cron]
+```toad.sh system sshkeys [cron]```
 
 This updates the local and current user's authorized_keys file with the keys located in the ssh directory of the repository from the configured branch. Please don' use this on your own machine, because all group member will gain access to your system and your own authorized_keys file is lost. You have been warned.
 
 Arguments:
-* cron - this removes the confirmation (usefull for cron)
+* ```cron``` - this removes the confirmation (usefull for cron)
 
-### toad.sh system rebuild [cron]
+```toad.sh system rebuild [cron]```
 
 This removes the build directory and rebuild the whole project from the configured build branch. 
 
 Arguments:
-* cron - this removes the confirmation (usefull for cron)
+* ```cron``` - this removes the confirmation (usefull for cron)
 
-### toad.sh system resetbuild [cron]
+```toad.sh system resetbuild [cron]```
 
 This will reset the working dir to the current state of the configured branch and proceed like rebuild explained before. This reset will lead to a loss of all unpushed changes. You habe been warned.
 
 Arguments:
-* cron - this removes the confirmation (usefull for cron)
+* ```cron``` - this removes the confirmation (usefull for cron)
 
-### toad.sh system run [nogui,fast,drive,manual,customtrack] [trackname]
+```toad.sh system run [nogui,fast,drive,manual,customtrack]``` [trackname]
 
 This will run the gazebo simuation on the track which is specified in toad.settings.
 
