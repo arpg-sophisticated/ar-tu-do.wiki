@@ -63,3 +63,7 @@ ssh -XC USER@CARIP
 cd PROJECTPATH/ros_ws
 source ./devel/setup.bash && rosrun rqt_reconfigure rqt_reconfigure
 ```
+
+# Parameters of algorithms
+
+Please have a look at [[ RQT Settings of Wallfollowing 5 and parameter optimization]] to gain more information about parameters.
