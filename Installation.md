@@ -10,11 +10,16 @@ First install some packages
 
 ```sudo apt-get install libeigen3-dev python-wstool libsdl2-dev clang-format-3.9 libyaml-cpp0.5v5 ca-certificates```
 
-Now we set some variables
+Now run basic installation of ROS and CUDA
 
 ```
 source /etc/lsb-release
 CUDA_SHORT=10-2
+SRC_PATH=$(pwd)
+ROS_DISTRO=melodic
+GH_REPO_NAME=ar-tu-do
+DOXYFILE=$TRAVIS_BUILD_DIR/docs/master/Doxyfile
+GH_REPO_REF=github.com/arpg-sophisticated/ar-tu-do.git
 UBUNTU_VERSION=ubuntu${DISTRIB_RELEASE/./}
 wget https://developer.download.nvidia.com/compute/cuda/repos/${UBUNTU_VERSION}/x86_64/cuda-${UBUNTU_VERSION}.pin
 sudo mv cuda-${UBUNTU_VERSION}.pin /etc/apt/preferences.d/cuda-repository-pin-600
@@ -39,4 +44,14 @@ sudo apt-get install -y "ros-${ROS_DISTRO}-ros-base" python-rosdep
 source /opt/ros/${ROS_DISTRO}/setup.bash
 sudo rosdep init
 rosdep update
+```
+
+Now clone and enter directory. Then run
+
+```
+wstool init
+wstool up
+source /opt/ros/${ROS_DISTRO}/setup.bash
+rosdep install -y --from-paths src --ignore-src --rosdistro ${ROS_DISTRO}
+sudo pip install autopep8
 ```
