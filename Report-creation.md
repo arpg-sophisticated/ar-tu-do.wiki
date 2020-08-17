@@ -1,0 +1,1 @@
+We added a module to ```toad.sh```, that helps you creating various plots from collected telemetry data with Latex' PGFPlots. Please have a look at [[ Manual toad.sh ]] for more information.
