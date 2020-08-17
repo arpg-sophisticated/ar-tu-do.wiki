@@ -8,6 +8,7 @@ In general we provide additional information about several components that are n
 * [[ General usage ]]
 * [[ Testing and results ]]
 * [[ Obstacles ]]
+* [[ Voxel ]]
 * [[ RQT Settings of algorithms and parameter optimization]]
 * [[ Q-Learning ]]
 * [[ Available Tracks ]]
