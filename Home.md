@@ -2,7 +2,7 @@ Welcome to the wiki, a collection of information about the following Autonomous 
 
 In general we provide additional information about several components that are new or was changed from previous groups' project. For more information please visit their Wiki as linked at the end of the page.
 
-# Usefull articles
+# Useful articles
 * [[ Manual toad.sh ]]
 * [[ Installation ]]
 * [[ General usage ]]
