@@ -1,3 +1,7 @@
-It was on goal of the project to implement obstacle detection and avoidance. The good news: The car is able to drive around them as it detects them as part of the track if they stand by the side and drives through the bigger gap. The avoidance of mid-standing obstacles should also work (unless they're exactly(!) in the middle) but we wasn't able to test that in depth because our testsite only allowed a very narrow track (1.2m width).
+It was on goal of the project to implement obstacle detection and avoidance. The good news: The car is able to drive around them as it detects them as part of the track if they stand by the side and drives through the bigger gap. The avoidance of mid-standing obstacles should also work (unless they're exactly(!) in the middle) but we wasn't able to test that in depth because our testsite only allowed a very narrow track (1.2m width). This works because of our actual driving algorithm approach (Wallfollowing).
 
-FIXME PETE
+Our actual obstacle avoidance approach is right now in a state of work in progress. He is reliying on our recognise pipepline and works for the first obstacle the recognise on the track. The approach is to not change the acutal driving algorithm of the car, but give the driving algorithm new information about the track by adding a virtual wall into the track, to direct the car around the obstacle.
+
+Because of our testing situation and the reliance on the obstacle and wall detection, this approach isnt in use and has to be tested and improve to some bug.
+
+This approach is aiming in the first step to avoid static obstacles, but we also have high hopes, that this obstacle avoidence approach can also be used for static obstacles.
