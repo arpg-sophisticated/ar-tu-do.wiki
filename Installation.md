@@ -82,7 +82,7 @@ echo
 
 ### clone.sh
 
-´´´
+```
 #!/bin/bash
 # clone repository and setup
 # written 2020 by Marcel Ebbrecht <marcel.ebbrecht@tu-dortmund.de>
