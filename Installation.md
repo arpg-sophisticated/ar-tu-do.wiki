@@ -105,5 +105,4 @@ echo
 echo
 echo "Setup of repository done, now configure toad.settings and have phun!"
 echo
-
-´´´
+```
