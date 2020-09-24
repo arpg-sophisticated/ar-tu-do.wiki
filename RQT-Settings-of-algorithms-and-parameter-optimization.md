@@ -6,7 +6,7 @@ It is possible to save and load settings with that tool. We placed some working 
 
 In the following we'll give you an overview about the parameters:
 
-- Wallfollowing-Algorithmus
+Wallfollowing-Algorithmus
         -  \texttt{usable\_laser\_range}: Genutzter LiDAR-Sichtbereich in Grad
         -  \texttt{usable\_laser\_range\_wall\_detection}: Genutzter LiDAR-Sichtbereich in Grad, in dem die Trennung zwischen den beiden Wänden erkannt werden kann
         -  \texttt{max\_laser\_range}: Maximale Distanz bis zu der der LiDAR-Punkte genutzt werden
