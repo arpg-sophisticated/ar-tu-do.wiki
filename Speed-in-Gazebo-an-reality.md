@@ -1,5 +1,3 @@
 The current speed of the car is provided in two different ways:
 - **Simulation:** Gazebo return the speed of the car. This is exact.
-- **Reality:** The speed is calculated by the current RPMs of the motor. The correct transmission factor is 48 (was 20, both number are on the website of the car manufacturer, we just tested both).
-
-FIXME Robin
+- **Reality:** The speed is calculated by the current RPMs of the motor. The correct transmission factor is 48 (was 20, both number are on the website of the car manufacturer, we just tested both). The driving algorithms send a speed to the Acceleration Controller. This approaches the speed in a controlled manner with a fixed acceleration. An update frequency of 100Hz is used. The newly determined speed is then sent to the car, which ensures that the speed is reached as quickly as possible. Due to the short update interval, the Acceleration Controller will then have a fairly accurate current speed available, which can then be accessed.
