@@ -12,7 +12,7 @@ I assume we start with a clean installed system. My hardware:
 
 ## Basic setup
 
-Install fresh and clean Ubuntu. Activate installation of 3rd party drivers and use LVM.
+Install fresh and clean Ubuntu 18.04. Activate installation of 3rd party drivers and use LVM.
 
 On my system (NVidia Card) I cannot login. Switch to console with Ctrl+Alt+F2, login and 
 
