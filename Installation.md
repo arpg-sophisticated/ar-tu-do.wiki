@@ -10,6 +10,8 @@ I assume we start with a clean installed system. My hardware:
   * 120 GB SSD SATA
   * Nvidia GTX 1060 6 GB
 
+This can also be installed in a VM. I tested it with Virtual-Box and activated 3D support.
+
 ## Basic setup
 
 Install fresh and clean Ubuntu 18.04. Activate installation of 3rd party drivers and use LVM.
