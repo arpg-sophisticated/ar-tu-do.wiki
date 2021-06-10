@@ -10,7 +10,7 @@ I assume we start with a clean installed system. My hardware:
   * 120 GB SSD SATA
   * Nvidia GTX 1060 6 GB
 
-This can also be installed in a VM. I tested it with Virtual-Box and activated 3D support.
+This can also be installed in a VM. I tested it with Virtual-Box and activated 3D support - but don't expect too much performance from RVIZ.
 
 ## Basic setup
 
