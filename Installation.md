@@ -12,7 +12,7 @@ I assume we start with a clean installed system. My hardware:
 
 This can also be installed in a VM. I tested it with Virtual-Box and activated 3D support - but don't expect too much performance from RVIZ.
 
-** IMPORTANT: Please don't copy paste whole blocks. Instead copy commands line by line, otherwise some commands won't be executed.**
+*IMPORTANT: Please don't copy paste whole blocks. Instead copy commands line by line, otherwise some commands won't be executed.*
 
 ## Basic setup
 
