@@ -101,14 +101,12 @@ exit
 
 ## Install zed
 ```
-sudo su
 CUDA_HOME=/usr/local/cuda-10.2
 LD_LIBRARY_PATH=${CUDA_HOME}/lib64:${LD_LIBRARY_PATH}
 PATH=${CUDA_HOME}/bin:${PATH}
 wget https://download.stereolabs.com/zedsdk/3.1/cu102/ubuntu18 -O /tmp/zed_sdk.run
 chmod +x /tmp/zed_sdk.run
 /tmp/zed_sdk.run -- silent skip_tools
-exit
 ```
 
 ## Install a lib
