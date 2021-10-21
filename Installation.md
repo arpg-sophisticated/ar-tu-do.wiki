@@ -58,7 +58,7 @@ exit
 ```
 sudo su
 apt-get install -y vim git python-catkin-tools libsdl2-dev ros-melodic-ackermann-msgs ros-melodic-serial ros-melodic-desktop-full gazebo9 libgazebo9-dev ros-melodic-gazebo-ros-control mplayer ffmpeg mencoder netcat ros-melodic-rviz-imu-plugin ros-melodic-depthimage-to-laserscan ros-melodic-jsk-rviz-plugins
-apt-get install -y libignition-math2-dev
+apt-get install -y libignition-math2-dev nmap net-tools
 apt-get install -y python-rosinstall python-rosinstall-generator python-wstool build-essential python-rosdep
 exit
 ```
